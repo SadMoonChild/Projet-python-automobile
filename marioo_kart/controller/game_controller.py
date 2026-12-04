@@ -43,7 +43,8 @@ class GameController:
     def handle_keydown(self, key: int) -> None:
         state = self.model.state
 
-        if state == GameState.MENU:      # Quand on presse ENTRER on passe successivement par les menus,  
+        if state == GameState.MENU:      # Quand on presse ENTRER on passe successivement par les menus,
+            self.handle_menu_key(key)
         elif state == GameState.CIRCUIT_SELECT: # le circuit select,
             self.handle_circuit_select_key(key)
         elif state == GameState.VEHICLE_SELECT:
